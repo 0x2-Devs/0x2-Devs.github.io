@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    function openContactForm() {
+      if (location.hash === '#contact') location.replace('about.html' + location.search + '#contact');
+    }
+    window.addEventListener('hashchange', openContactForm);
+    openContactForm();
+  </script>
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://0x2-devs.com/">
   <meta name="description" content="Independent apps for family life, everyday tasks and games, plus Keystone for commercial property teams.">
