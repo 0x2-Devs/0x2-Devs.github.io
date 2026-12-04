@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4YP362KB64.com.ox2devs.scrambling"],
+        "components": [
+          {
+            "/": "/scrambling.html",
+            "?": { "player": "?*" },
+            "comment": "Shared PlayerTag links open the player's profile in Scrambling."
+          }
+        ]
+      }
+    ]
+  }
+}
